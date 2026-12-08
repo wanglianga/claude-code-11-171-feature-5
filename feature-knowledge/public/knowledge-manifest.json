@@ -1,0 +1,27 @@
+{
+  "releases": {
+    "R8": {
+      "kind": "current",
+      "entry": "index.html",
+      "script": "home.js",
+      "aliases": [],
+      "script_sha256": "09895cc1757106c5b5e27b33403aebb458440701f4a228dbd3641ac0005d544b"
+    },
+    "R7": {
+      "kind": "history",
+      "entry": "archive.html",
+      "script": "archive.js",
+      "aliases": [
+        "history/R7/index.html",
+        "history/R7/archive.html",
+        "history/R7/archive.js"
+      ],
+      "script_sha256": "a06ab204ebf9108090f590e4dc48f17a1cbd6d18ede973f68fd8d8a5e25e2c4b"
+    }
+  },
+  "alias_targets": {
+    "history/R7/index.html": "archive.html",
+    "history/R7/archive.html": "archive.html",
+    "history/R7/archive.js": "archive.js"
+  }
+}

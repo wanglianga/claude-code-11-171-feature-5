@@ -1,0 +1,49 @@
+{
+  "revision": "R8",
+  "kind": "current",
+  "public_entry": "index.html",
+  "public_script": "home.js",
+  "aliases": [],
+  "internal_map": "diagnostics/R8/home.js.map",
+  "map": {
+    "bytes": 684,
+    "sha256": "6ce0cb9b79767d6f5680fe8809a4efeb71c1f4ebb32a1ed83584f100b5e151de",
+    "version": 3,
+    "sources": [
+      "../src/highlight.ts",
+      "../src/entry.ts"
+    ],
+    "embedded_sources_content": [
+      "../src/highlight.ts",
+      "../src/entry.ts"
+    ]
+  },
+  "source_files": [
+    {
+      "name": "entry.ts",
+      "bytes": 152,
+      "sha256": "0404247fa8a9c97af49b51b3280d121921ae761055126c5bc60deed53dfebc08"
+    },
+    {
+      "name": "highlight.ts",
+      "bytes": 212,
+      "sha256": "9a4d081c6f1e9b6e6cc1aba10330e3ad2b2f976a02502d386542c2900192cf1c"
+    }
+  ],
+  "public_assets": {
+    "index.html": {
+      "bytes": 270,
+      "sha256": "59a1825a8893bf51dd689232bff1d54fba814bb2d131873a4aec1a289985562e",
+      "mapping_reference_stripped": false
+    },
+    "home.js": {
+      "bytes": 205,
+      "sha256": "09895cc1757106c5b5e27b33403aebb458440701f4a228dbd3641ac0005d544b",
+      "mapping_reference_stripped": true
+    }
+  },
+  "missing_on_build_only_workstation": [
+    "diagnostics/R8/home.js.map（版本化 source map）",
+    "diagnostics/R8/sources/ 下的原始 TypeScript 模块（亦可凭发布号从 source-tree/R8 取用）"
+  ]
+}

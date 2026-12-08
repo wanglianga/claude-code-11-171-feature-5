@@ -8,6 +8,8 @@ services:
     environment:
       APP_DB_PATH: /app/data/app.db
       STATIC_DIR: /app/frontend/dist
+      KNOWLEDGE_PUBLIC_DIR: /app/feature-knowledge/public
+      KNOWLEDGE_DIAG_DIR: /app/feature-knowledge/diagnostics
     volumes:
       # SQLite 持久化到命名卷；执行 docker compose down -v 可回到种子基线
       - app-data:/app/data

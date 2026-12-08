@@ -47,6 +47,8 @@ button.danger { color: var(--danger); border-color: #f0c4c0; }
 button.danger:hover { background: var(--danger-soft); }
 button.warn { color: var(--warn); border-color: #ecd2a8; }
 button.small { padding: 3px 10px; font-size: 12px; }
+a.small { display: inline-block; padding: 3px 10px; font-size: 12px; border: 1px solid var(--line); border-radius: 6px; text-decoration: none; color: var(--brand); background: #fff; }
+a.small:hover { background: var(--brand-soft); }
 button:disabled { opacity: 0.5; cursor: not-allowed; }
 
 input, textarea, select {

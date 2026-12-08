@@ -1,0 +1,280 @@
+{
+  "base": "http://127.0.0.1:8000",
+  "total": 30,
+  "passed": 30,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "公共入口渲染 R8",
+      "status": "PASS",
+      "detail": {
+        "url": "/knowledge/index.html",
+        "dom": "精选校订 R8",
+        "status": 200
+      }
+    },
+    {
+      "name": "R8 文档响应无 SourceMap 头",
+      "status": "PASS",
+      "detail": {
+        "accept-ranges": "bytes",
+        "cache-control": "no-store",
+        "content-length": "270",
+        "content-type": "text/html; charset=utf-8",
+        "date": "Tue, 08 Dec 2026 14:45:37 GMT",
+        "etag": "\"caa02590ff0e0bfcb50cb3913b07e147\"",
+        "last-modified": "Tue, 08 Dec 2026 14:23:54 GMT",
+        "server": "uvicorn",
+        "x-content-type-options": "nosniff"
+      }
+    },
+    {
+      "name": "R8 公开脚本无映射引用/映射头",
+      "status": "PASS",
+      "detail": {
+        "url": "/knowledge/home.js",
+        "cache-control": "no-store"
+      }
+    },
+    {
+      "name": "R8 diagnosticProbe 发布故障栈坐标",
+      "status": "PASS",
+      "detail": {
+        "threw": true,
+        "message": "release diagnostic fixture",
+        "stack": "Error: release diagnostic fixture\n    at e (http://127.0.0.1:8000/knowledge/home.js:1:42)\n    at eval (eval at evaluate (:370:30), <anonymous>:3:14)\n    at new Promise (<anonymous>)\n    at eval (eval at evaluate (:370:30), <anonymous>:1:7)\n    at UtilityScript.evaluate (<anonymous>:372:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)",
+        "url": "http://127.0.0.1:8000/knowledge/home.js",
+        "line": 1,
+        "column": 42
+      }
+    },
+    {
+      "name": "公共入口渲染 R7",
+      "status": "PASS",
+      "detail": {
+        "url": "/knowledge/archive.html",
+        "dom": "归档 · R7",
+        "status": 200
+      }
+    },
+    {
+      "name": "R7 文档响应无 SourceMap 头",
+      "status": "PASS",
+      "detail": {
+        "accept-ranges": "bytes",
+        "cache-control": "no-store",
+        "content-length": "270",
+        "content-type": "text/html; charset=utf-8",
+        "date": "Tue, 08 Dec 2026 14:45:37 GMT",
+        "etag": "\"b08d32be0445b728b07fc4f00be826c6\"",
+        "last-modified": "Tue, 08 Dec 2026 14:23:54 GMT",
+        "server": "uvicorn",
+        "x-content-type-options": "nosniff"
+      }
+    },
+    {
+      "name": "R7 公开脚本无映射引用/映射头",
+      "status": "PASS",
+      "detail": {
+        "url": "/knowledge/archive.js",
+        "cache-control": "no-store"
+      }
+    },
+    {
+      "name": "R7 diagnosticProbe 发布故障栈坐标",
+      "status": "PASS",
+      "detail": {
+        "threw": true,
+        "message": "release diagnostic fixture",
+        "stack": "Error: release diagnostic fixture\n    at e (http://127.0.0.1:8000/knowledge/archive.js:1:42)\n    at eval (eval at evaluate (:370:30), <anonymous>:3:14)\n    at new Promise (<anonymous>)\n    at eval (eval at evaluate (:370:30), <anonymous>:1:7)\n    at UtilityScript.evaluate (<anonymous>:372:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)",
+        "url": "http://127.0.0.1:8000/knowledge/archive.js",
+        "line": 1,
+        "column": 42
+      }
+    },
+    {
+      "name": "旧书签别名可达且无映射 /knowledge/history/R7/index.html",
+      "status": "PASS",
+      "detail": {
+        "status": 200
+      }
+    },
+    {
+      "name": "旧书签别名可达且无映射 /knowledge/history/R7/archive.html",
+      "status": "PASS",
+      "detail": {
+        "status": 200
+      }
+    },
+    {
+      "name": "旧书签别名可达且无映射 /knowledge/history/R7/archive.js",
+      "status": "PASS",
+      "detail": {
+        "status": 200
+      }
+    },
+    {
+      "name": "旧书签别名可达且无映射 /knowledge/history/R7/",
+      "status": "PASS",
+      "detail": {
+        "status": 200
+      }
+    },
+    {
+      "name": "别名页真实浏览器显示所属校订版 R7",
+      "status": "PASS",
+      "detail": {
+        "dom": "归档 · R7"
+      }
+    },
+    {
+      "name": "别名页故障栈与正式历史页同源",
+      "status": "PASS",
+      "detail": {
+        "threw": true,
+        "message": "release diagnostic fixture",
+        "stack": "Error: release diagnostic fixture\n    at e (http://127.0.0.1:8000/knowledge/history/R7/archive.js:1:42)\n    at eval (eval at evaluate (:370:30), <anonymous>:3:14)\n    at new Promise (<anonymous>)\n    at eval (eval at evaluate (:370:30), <anonymous>:1:7)\n    at UtilityScript.evaluate (<anonymous>:372:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)",
+        "url": "http://127.0.0.1:8000/knowledge/history/R7/archive.js",
+        "line": 1,
+        "column": 42
+      }
+    },
+    {
+      "name": "浏览器加载两版页面均未自动拉取 .map",
+      "status": "PASS",
+      "detail": []
+    },
+    {
+      "name": "历史泄露映射路径持续 404（含值班令牌）：/knowledge/home.js.map",
+      "status": "PASS",
+      "detail": {
+        "status": 404
+      }
+    },
+    {
+      "name": "历史泄露映射路径持续 404（含值班令牌）：/knowledge/archive.js.map",
+      "status": "PASS",
+      "detail": {
+        "status": 404
+      }
+    },
+    {
+      "name": "历史泄露映射路径持续 404（含值班令牌）：/knowledge/history/R7/browser.map",
+      "status": "PASS",
+      "detail": {
+        "status": 404
+      }
+    },
+    {
+      "name": "历史泄露映射路径持续 404（含值班令牌）：/knowledge/history/R7/anything.map",
+      "status": "PASS",
+      "detail": {
+        "status": 404
+      }
+    },
+    {
+      "name": "匿名访问诊断总览 401",
+      "status": "PASS",
+      "detail": {
+        "status": 401
+      }
+    },
+    {
+      "name": "普通成员访问诊断总览 403",
+      "status": "PASS",
+      "detail": {
+        "status": 403
+      }
+    },
+    {
+      "name": "值班人员 admin 访问诊断总览 200",
+      "status": "PASS",
+      "detail": {
+        "status": 200
+      }
+    },
+    {
+      "name": "值班人员 modjia 访问诊断总览 200",
+      "status": "PASS",
+      "detail": {
+        "status": 200
+      }
+    },
+    {
+      "name": "R8 故障栈定位回原始模块行号",
+      "status": "PASS",
+      "detail": {
+        "generated": "http://127.0.0.1:8000/knowledge/home.js:1:42",
+        "original": "../src/highlight.ts:6:9",
+        "source_line": "  throw new Error('release diagnostic fixture');"
+      }
+    },
+    {
+      "name": "R7 故障栈定位回原始模块行号",
+      "status": "PASS",
+      "detail": {
+        "generated": "http://127.0.0.1:8000/knowledge/archive.js:1:42",
+        "original": "../src/archive.ts:9:9",
+        "source_line": "  throw new Error('release diagnostic fixture');"
+      }
+    },
+    {
+      "name": "值班可取版本化 source map（发布根之外）",
+      "status": "PASS",
+      "detail": {
+        "sources": [
+          "../src/highlight.ts",
+          "../src/entry.ts"
+        ]
+      }
+    },
+    {
+      "name": "值班可取伴随原始模块 highlight.ts",
+      "status": "PASS",
+      "detail": {
+        "status": 200
+      }
+    },
+    {
+      "name": "源码白名单拒绝越界路径",
+      "status": "PASS",
+      "detail": {
+        "status": 404
+      }
+    },
+    {
+      "name": "诊断归档 ≤ 32 KiB 且与接口数字一致",
+      "status": "PASS",
+      "detail": {
+        "bytes": 9993,
+        "limit": 32768,
+        "perRelease": {
+          "R8": {
+            "map": 684,
+            "sources": [
+              152,
+              212
+            ]
+          },
+          "R7": {
+            "map": 770,
+            "sources": [
+              299,
+              147
+            ]
+          }
+        }
+      }
+    },
+    {
+      "name": "缺料说明随诊断清单提供（构建产物工作站）",
+      "status": "PASS",
+      "detail": {
+        "missing": [
+          "diagnostics/R8/home.js.map（版本化 source map）",
+          "diagnostics/R8/sources/ 下的原始 TypeScript 模块（亦可凭发布号从 source-tree/R8 取用）"
+        ]
+      }
+    }
+  ]
+}

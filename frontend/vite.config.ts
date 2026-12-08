@@ -13,5 +13,7 @@ export default defineConfig({
   },
   build: {
     outDir: 'dist',
+    // 受控发布：公开构建产物绝不生成 source map，也不保留映射引用
+    sourcemap: false,
   },
 })

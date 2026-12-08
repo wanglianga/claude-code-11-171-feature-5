@@ -1,0 +1,108 @@
+{
+  "archive_limit_bytes": 32768,
+  "releases": {
+    "R8": {
+      "revision": "R8",
+      "kind": "current",
+      "public_entry": "index.html",
+      "public_script": "home.js",
+      "aliases": [],
+      "internal_map": "diagnostics/R8/home.js.map",
+      "map": {
+        "bytes": 684,
+        "sha256": "6ce0cb9b79767d6f5680fe8809a4efeb71c1f4ebb32a1ed83584f100b5e151de",
+        "version": 3,
+        "sources": [
+          "../src/highlight.ts",
+          "../src/entry.ts"
+        ],
+        "embedded_sources_content": [
+          "../src/highlight.ts",
+          "../src/entry.ts"
+        ]
+      },
+      "source_files": [
+        {
+          "name": "entry.ts",
+          "bytes": 152,
+          "sha256": "0404247fa8a9c97af49b51b3280d121921ae761055126c5bc60deed53dfebc08"
+        },
+        {
+          "name": "highlight.ts",
+          "bytes": 212,
+          "sha256": "9a4d081c6f1e9b6e6cc1aba10330e3ad2b2f976a02502d386542c2900192cf1c"
+        }
+      ],
+      "public_assets": {
+        "index.html": {
+          "bytes": 270,
+          "sha256": "59a1825a8893bf51dd689232bff1d54fba814bb2d131873a4aec1a289985562e",
+          "mapping_reference_stripped": false
+        },
+        "home.js": {
+          "bytes": 205,
+          "sha256": "09895cc1757106c5b5e27b33403aebb458440701f4a228dbd3641ac0005d544b",
+          "mapping_reference_stripped": true
+        }
+      },
+      "missing_on_build_only_workstation": [
+        "diagnostics/R8/home.js.map（版本化 source map）",
+        "diagnostics/R8/sources/ 下的原始 TypeScript 模块（亦可凭发布号从 source-tree/R8 取用）"
+      ]
+    },
+    "R7": {
+      "revision": "R7",
+      "kind": "history",
+      "public_entry": "archive.html",
+      "public_script": "archive.js",
+      "aliases": [
+        "history/R7/index.html",
+        "history/R7/archive.html",
+        "history/R7/archive.js"
+      ],
+      "internal_map": "diagnostics/R7/archive.js.map",
+      "map": {
+        "bytes": 770,
+        "sha256": "2a09b491a095a267faae864ae30a115240017b162376d2e55ac6edbf47ce10dc",
+        "version": 3,
+        "sources": [
+          "../src/archive.ts",
+          "../src/entry.ts"
+        ],
+        "embedded_sources_content": [
+          "../src/archive.ts",
+          "../src/entry.ts"
+        ]
+      },
+      "source_files": [
+        {
+          "name": "archive.ts",
+          "bytes": 299,
+          "sha256": "15142d1e89ed6b89add1fd930690fbfcec9fc9b7d934138030ebdc93288c29ec"
+        },
+        {
+          "name": "entry.ts",
+          "bytes": 147,
+          "sha256": "3308d5aae4e6c0eb00eea52d379385aedc7754174195a240474b11d3d5d9390c"
+        }
+      ],
+      "public_assets": {
+        "archive.html": {
+          "bytes": 270,
+          "sha256": "6cc093f7fd448becb96795f3de57e339ddd8e2e75959be41de503a35a70287c1",
+          "mapping_reference_stripped": false
+        },
+        "archive.js": {
+          "bytes": 196,
+          "sha256": "a06ab204ebf9108090f590e4dc48f17a1cbd6d18ede973f68fd8d8a5e25e2c4b",
+          "mapping_reference_stripped": false
+        }
+      },
+      "missing_on_build_only_workstation": [
+        "diagnostics/R7/archive.js.map（版本化 source map）",
+        "diagnostics/R7/sources/ 下的原始 TypeScript 模块（亦可凭发布号从 source-tree/R7 取用）"
+      ]
+    }
+  },
+  "archive_total_bytes": 9993
+}

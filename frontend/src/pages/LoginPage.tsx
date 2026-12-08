@@ -60,6 +60,15 @@ export default function LoginPage() {
           成稿关系：本系统实现「共享稿」——多个社区共用一份作者正文，各保本区讨论与逐区审批；
           新正文须所有在区社区都批准才共同替换，慢社区会拖住其他处。
         </p>
+        <h3>精选知识（受控发布，同域公开，无需登录）</h3>
+        <div className="pill-list">
+          <a className="small" href="/knowledge/index.html">当前校订版 R8</a>
+          <a className="small" href="/knowledge/archive.html">历史归档 R7（旧书签可直达）</a>
+        </div>
+        <p className="muted small-text" style={{ marginTop: 8 }}>
+          公开页面不提供源码映射与构建前模块；内部诊断材料仅值班人员经
+          <code> /api/diagnostics </code> 鉴权获取。
+        </p>
       </div>
     </div>
   )
